@@ -23,10 +23,6 @@ export default function Sidebar() {
       </div>
 
       <nav className="flex flex-col gap-1 p-2 flex-1">
-        <a href="/" className="flex items-center gap-3 px-3 py-2.5 rounded-md text-white/70 hover:bg-white/10 hover:text-white transition-colors duration-150">
-          <LayoutGrid size={20} className="shrink-0" strokeWidth={1.75} />
-          <span className="text-sm font-medium whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-150">Home</span>
-        </a>
         <a href={`${BASE}/`} className={`flex items-center gap-3 px-3 py-2.5 rounded-md transition-colors duration-150 ${isHome ? 'bg-[#3c001c] text-white' : 'text-white/70 hover:bg-white/10 hover:text-white'}`}>
           <Telescope size={20} className="shrink-0" strokeWidth={isHome ? 2.5 : 1.75} />
           <span className="text-sm font-medium whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-150">Research</span>
@@ -37,6 +33,13 @@ export default function Sidebar() {
         <SidebarTutorialButton />
         <FeedbackButton />
         <ThemeToggle />
+        <a
+          href="https://ai.txamfoundation.com"
+          className="flex items-center gap-3 px-3 py-2 rounded-md text-white/50 hover:text-white/80 hover:bg-white/10 transition-colors duration-150"
+        >
+          <LayoutGrid size={16} className="shrink-0" />
+          <span className="text-xs whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-150">Back to Fleet Dashboard</span>
+        </a>
       </div>
     </aside>
   );
