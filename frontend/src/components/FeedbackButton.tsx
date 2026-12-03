@@ -404,6 +404,14 @@ export default function FeedbackButton() {
               </button>
             </div>
 
+            <a
+              href="/ideas"
+              className="flex items-center justify-between gap-3 px-5 py-2.5 border-b border-[#EDEDED] bg-[#FAF7EE] text-xs text-[#500000] hover:bg-[#F3EEDC] transition-colors"
+            >
+              <span>Have an idea for AI at the Foundation?</span>
+              <span className="font-semibold underline">Submit an AI idea</span>
+            </a>
+
             {sent ? (
               <div className="px-5 py-8 text-center space-y-3">
                 <MessageSquarePlus size={28} className="mx-auto text-[#500000]" />

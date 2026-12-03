@@ -1,5 +1,355 @@
 # Deep Research Tool - Notes
 
+## 2026-11-16 - Moved to Concepts
+
+- Lane changed from Maintain to Concepts: the folder moved from `3. Maintain/Deep Research Tool` to `4. Concepts/Deep Research Tool`.
+- 14 links updated so they still resolve, including in `1. Backlog Priority/Due Diligence Research Prompts/Notes.md`, `1. Backlog Priority/Due Diligence Research Prompts/Overview.md`, `2. Archive/AI Intern - Summer 2026/Dominic-ActivityLog.md`, `3. Maintain/Foundation Infrastructure/Notes.md`.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Moved to Maintain
+
+- Lane changed from Active Priority to Maintain: the folder moved from `0. Active Priority/Deep Research Tool` to `3. Maintain/Deep Research Tool`.
+- 14 links updated so they still resolve, including in `1. Backlog Priority/Due Diligence Research Prompts/Notes.md`, `1. Backlog Priority/Due Diligence Research Prompts/Overview.md`, `2. Archive/AI Intern - Summer 2026/Dominic-ActivityLog.md`, `3. Maintain/Foundation Infrastructure/Notes.md`.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Master Plan: phase "Creation and Testing" added
+
+- New phase "Creation and Testing": 2026-07-01 to 2026-09-27 (estimated), done.
+- Why: Temporarily closed for new Deep Research Tool Redo - Currently used in the foundation living catalog.
+- By ahowerton@txamfoundation.com in the PM Dashboard AI Master Plan.
+
+## 2026-09-28 - Roadmap: task "Evaluator Report (if a score exists for this run)" done
+
+- Task "Evaluator Report (if a score exists for this run)": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Branch Map" done
+
+- Task "Branch Map": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Run Statistics" done
+
+- Task "Run Statistics": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Sources" done
+
+- Task "Sources": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Research Notes" done
+
+- Task "Research Notes": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Research Plan" done
+
+- Task "Research Plan": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Shared search layer (LangSearch) across Foundation AI tools" done
+
+- Task "Shared search layer (LangSearch) across Foundation AI tools": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Surface Deep Research as a tool in Foundation Secure Chat / OpenWebUI" done
+
+- Task "Surface Deep Research as a tool in Foundation Secure Chat / OpenWebUI": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Feed Deep Research output into Investment Risk Agent as context" done
+
+- Task "Feed Deep Research output into Investment Risk Agent as context": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Get feedback from 1–2 intended users (Investment Team, Development Officers)" done
+
+- Task "Get feedback from 1–2 intended users (Investment Team, Development Officers)": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Compare output quality to Perplexity / ChatGPT Deep Research" done
+
+- Task "Compare output quality to Perplexity / ChatGPT Deep Research": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Test against 3–5 real Foundation use cases (investment, donor, grant landscape)" done
+
+- Task "Test against 3–5 real Foundation use cases (investment, donor, grant landscape)": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Compare adaptive vs. linear pipeline on same queries" done
+
+- Task "Compare adaptive vs. linear pipeline on same queries": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Test on RTX PRO 6000 Blackwell hardware - benchmark speed improvement" done
+
+- Task "Test on RTX PRO 6000 Blackwell hardware - benchmark speed improvement": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Report search/filter in web UI history sidebar" done
+
+- Task "Report search/filter in web UI history sidebar": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task ".env editor / setup wizard in web UI for non-technical users" done
+
+- Task ".env editor / setup wizard in web UI for non-technical users": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "PDF export for final report" done
+
+- Task "PDF export for final report": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Cancel job endpoint" done
+
+- Task "Cancel job endpoint": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "LLM-polish pass inside each claim block for prose elegance (keep structure mechanical)" done
+
+- Task "LLM-polish pass inside each claim block for prose elegance (keep structure mechanical)": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Session scoping" done
+
+- Task "Session scoping": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Conversational context" done
+
+- Task "Conversational context": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Report-grounded responses" done
+
+- Task "Report-grounded responses": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Web search as a tool call" done
+
+- Task "Web search as a tool call": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Post-research chat surface" done
+
+- Task "Post-research chat surface": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Data-handling check - confirm what's fed into the Copilot Researcher prompt stays within AI Acceptable Use Policy bounds for Restricted/Sensitive Data before this touches real due-diligence subjects (Copilot itself is already an approved tool, so this is a data-in-the-prompt check, not a tool-approval question)" done
+
+- Task "Data-handling check - confirm what's fed into the Copilot Researcher prompt stays within AI Acceptable Use Policy bounds for Restricted/Sensitive Data before this touches real due-diligence subjects (Copilot itself is already an approved tool, so this is a data-in-the-prompt check, not a tool-approval question)": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Determine which output format (Research Summary / Full Analysis / Concise) this mode defaults to - Chris's ask is specifically for something simpler/tighter than all three current defaults" done
+
+- Task "Determine which output format (Research Summary / Full Analysis / Concise) this mode defaults to - Chris's ask is specifically for something simpler/tighter than all three current defaults": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Resolve the single-run-vs-two-platform tradeoff above once the validation test has a result" done
+
+- Task "Resolve the single-run-vs-two-platform tradeoff above once the validation test has a result": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Decide manual hand-off (copy/paste Copilot Researcher output into the tool) vs. API/connector automation" done
+
+- Task "Decide manual hand-off (copy/paste Copilot Researcher output into the tool) vs. API/connector automation": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Confirm exact model/version to target at build time rather than assuming "GPT-5.6 Sol" is still current" done
+
+- Task "Confirm exact model/version to target at build time rather than assuming "GPT-5.6 Sol" is still current": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Define the seed-ingestion format - what a Copilot Researcher output needs to look like to feed cleanly into the adaptive claims-model loop (raw prose vs. pre-decomposed claims, whether citations carry over)" done
+
+- Task "Define the seed-ingestion format - what a Copilot Researcher output needs to look like to feed cleanly into the adaptive claims-model loop (raw prose vs. pre-decomposed claims, whether citations carry over)": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Validation test" done
+
+- Task "Validation test": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Format wired into the synthesizer" done
+
+- Task "Format wired into the synthesizer": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "AI recommendation logic" done
+
+- Task "AI recommendation logic": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Output format selector in pre-run phase" done
+
+- Task "Output format selector in pre-run phase": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Active-personality indicator (roadmap entry added 2026-04-27)" done
+
+- Task "Active-personality indicator (roadmap entry added 2026-04-27)": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Compare outputs on 3 test cases that broke the linear pipeline:" done
+
+- Task "Compare outputs on 3 test cases that broke the linear pipeline:": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Grounding-pass integration with adaptive loop (claims.json exists but grounding.run_all() not yet wired)" done
+
+- Task "Grounding-pass integration with adaptive loop (claims.json exists but grounding.run_all() not yet wired)": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Live claims-board UI - frontend subscribes to claims_snapshot / claims_update events" done
+
+- Task "Live claims-board UI - frontend subscribes to claims_snapshot / claims_update events": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Prose scaffolding leak fixes (partial - fix committed but may need further tuning)" done
+
+- Task "Prose scaffolding leak fixes (partial - fix committed but may need further tuning)": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Adaptive clarifications UX improvements (roadmap entry added 2026-04-27)" done
+
+- Task "Adaptive clarifications UX improvements (roadmap entry added 2026-04-27)": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "systemd persistence for the agent (currently a nohup job, won't survive reboot)" done
+
+- Task "systemd persistence for the agent (currently a nohup job, won't survive reboot)": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Task-routing config" done
+
+- Task "Task-routing config": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Model bake-off on Deathstar" done
+
+- Task "Model bake-off on Deathstar": blocked → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Improve query decomposition (it produced 1 mega-claim instead of sub-claims — model/prompt)" done
+
+- Task "Improve query decomposition (it produced 1 mega-claim instead of sub-claims — model/prompt)": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Fetcher: JS-rendered page support (Playwright/headless or reader API) — secondary: SearXNG finds the correct page but the static fetcher gets ~497 chars from JS/ASP.NET sites (incl. txamfoundation.com). Real, but not the primary problem." done
+
+- Task "Fetcher: JS-rendered page support (Playwright/headless or reader API) — secondary: SearXNG finds the correct page but the static fetcher gets ~497 chars from JS/ASP.NET sites (incl. txamfoundation.com). Real, but not the primary problem.": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Biographical/recency claims" done
+
+- Task "Biographical/recency claims": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Surface biographical/recency facts" done
+
+- Task "Surface biographical/recency facts": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Visual QA the re-skin live" done
+
+- Task "Visual QA the re-skin live": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Recency / is-living guard (still open from Mays)" done
+
+- Task "Recency / is-living guard (still open from Mays)": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "JS-rendered + PDF fetcher — PROMOTE to near-term (was "secondary" below). The Mitchell run proves it's the binding constraint for Foundation-site-heavy subjects: budget burned on txamfoundation.com/.aspx (JS) + cdn.txamfoundation.com/.pdf + tamus.edu/*.pdf that extracted ~nothing. Playwright/headless for JS + a PDF text extractor." done
+
+- Task "JS-rendered + PDF fetcher — PROMOTE to near-term (was "secondary" below). The Mitchell run proves it's the binding constraint for Foundation-site-heavy subjects: budget burned on txamfoundation.com/.aspx (JS) + cdn.txamfoundation.com/.pdf + tamus.edu/*.pdf that extracted ~nothing. Playwright/headless for JS + a PDF text extractor.": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "🔴 Corroboration-aware budget — Mitchell ended with 7 single-source partials and 0 supported because budget ran out before double-sourcing. When many claims sit at partial with one source, spend remaining budget seeking a 2nd corroborating source rather than raising new claims (would've converted partials → supported)." done
+
+- Task "🔴 Corroboration-aware budget — Mitchell ended with 7 single-source partials and 0 supported because budget ran out before double-sourcing. When many claims sit at partial with one source, spend remaining budget seeking a 2nd corroborating source rather than raising new claims (would've converted partials → supported).": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "🔴 Source-ranking in fetch priority + synthesis — on the Mitchell run the best sources (chron.com "$35M gift / largest A&M donor", philanthropy.com obituary, physicstoday.aip.org, Wikipedia) WERE fetched but the synthesizer headlined a content farm instead. Rank fetch queue + prefer high-credibility sources when writing the brief." done
+
+- Task "🔴 Source-ranking in fetch priority + synthesis — on the Mitchell run the best sources (chron.com "$35M gift / largest A&M donor", philanthropy.com obituary, physicstoday.aip.org, Wikipedia) WERE fetched but the synthesizer headlined a content farm instead. Rank fetch queue + prefer high-credibility sources when writing the brief.": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "🔴 Expand the credibility filter to content-farm bio sites — studentsandparents.com, mabumbe.com, goodreturns.in, celebritynetworth.com dominated the Mitchell prose and one fed a WRONG fact ("$2.5B net worth as of 2024" for a man who died 2013). Add these to LOW_CREDIBILITY_DOMAINS, or better, build a positive credibility tier (news / .edu / .gov / Wikipedia / official-foundation > bio aggregators)." done
+
+- Task "🔴 Expand the credibility filter to content-farm bio sites — studentsandparents.com, mabumbe.com, goodreturns.in, celebritynetworth.com dominated the Mitchell prose and one fed a WRONG fact ("$2.5B net worth as of 2024" for a man who died 2013). Add these to LOW_CREDIBILITY_DOMAINS, or better, build a positive credibility tier (news / .edu / .gov / Wikipedia / official-foundation > bio aggregators).": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "**Near-duplicate claim merge** — the two death claims ("Sept 2022" supported + "Sept 12 2022" partial) are semantically one. Deferred: needs fuzzy/LLM matching to merge safely across different statuses/confidences (a blind string merge is risky)." done
+
+- Task "**Near-duplicate claim merge** — the two death claims ("Sept 2022" supported + "Sept 12 2022" partial) are semantically one. Deferred: needs fuzzy/LLM matching to merge safely across different statuses/confidences (a blind string merge is risky).": deferred → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Don't force-fetch off-entity URLs" done
+
+- Task "Don't force-fetch off-entity URLs": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Re-judge Gemma vs Qwen/Tongyi on real output now that the tool actually talks to the model — model swap is now an enhancement, not a fix. (Deep Lowry Mays prospect run 2026-06-03 = solid profile but 2/19 supported + entity drift → real motivation for a stronger model)" done
+
+- Task "Re-judge Gemma vs Qwen/Tongyi on real output now that the tool actually talks to the model — model swap is now an enhancement, not a fix. (Deep Lowry Mays prospect run 2026-06-03 = solid profile but 2/19 supported + entity drift → real motivation for a stronger model)": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Benchmark Odysseus (Tongyi/IterResearch) vs. in-house dev2 on the Foundation use cases (investment / donor / grant landscape) - quality, speed, citation grounding" done
+
+- Task "Benchmark Odysseus (Tongyi/IterResearch) vs. in-house dev2 on the Foundation use cases (investment / donor / grant landscape) - quality, speed, citation grounding": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Path-based deploy: aisandbox.txamfoundation.com/odysseus (APP_BIND=0.0.0.0, NPM Custom Location)" done
+
+- Task "Path-based deploy: aisandbox.txamfoundation.com/odysseus (APP_BIND=0.0.0.0, NPM Custom Location)": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Serve Tongyi-30B-A3B FP16 on one RTX PRO 6000 card via vLLM/LiteLLM; point Odysseus at the cluster endpoint - fully local, air-gapped" done
+
+- Task "Serve Tongyi-30B-A3B FP16 on one RTX PRO 6000 card via vLLM/LiteLLM; point Odysseus at the cluster endpoint - fully local, air-gapped": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Run our 3 linear-pipeline-breaking test cases (David Riggs / Jennifer Ann Scasta / Stephen Guetersloh) through Odysseus; compare to dev2 adaptive loop output" done
+
+- Task "Run our 3 linear-pipeline-breaking test cases (David Riggs / Jennifer Ann Scasta / Stephen Guetersloh) through Odysseus; compare to dev2 adaptive loop output": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Stand up Odysseus workspace + bundled SearXNG on aivm via Docker Compose (:7000), drive the loop with Tongyi-30B-A3B via OpenRouter - judges the harness independent of hardware (NB: remote model breaks the air-gapped rule; interim only)" done
+
+- Task "Stand up Odysseus workspace + bundled SearXNG on aivm via Docker Compose (:7000), drive the loop with Tongyi-30B-A3B via OpenRouter - judges the harness independent of hardware (NB: remote model breaks the air-gapped rule; interim only)": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "If "engine only," compare integrating upstream Tongyi DeepResearch directly vs. the whole Odysseus workspace" done
+
+- Task "If "engine only," compare integrating upstream Tongyi DeepResearch directly vs. the whole Odysseus workspace": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Adopt / Complement / Harvest" done
+
+- Task "Adopt / Complement / Harvest": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Roadmap: task "Write the manual (content/wiki/deep-research-agent/) and add the Help button, during the next session with substantial work here." done
+
+- Task "Write the manual (content/wiki/deep-research-agent/) and add the Help button, during the next session with substantial work here.": to do → done.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Moved to Active Priority
+
+- Lane changed from Archive to Active Priority: the folder moved from `2. Archive/Deep Research Tool` to `0. Active Priority/Deep Research Tool`.
+- 14 links updated so they still resolve, including in `0. Active Priority/Due Diligence Research Prompts/Notes.md`, `0. Active Priority/Due Diligence Research Prompts/Overview.md`, `0. Active Priority/Foundation Infrastructure/Notes.md`, `2. Archive/AI Intern - Summer 2026/Dominic-ActivityLog.md`.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
+## 2026-09-28 - Moved to Archive
+
+- Lane changed from Active Priority to Archive: the folder moved from `0. Active Priority/Deep Research Tool` to `2. Archive/Deep Research Tool`.
+- 14 links updated so they still resolve, including in `0. Active Priority/Due Diligence Research Prompts/Notes.md`, `0. Active Priority/Due Diligence Research Prompts/Overview.md`, `0. Active Priority/Foundation Infrastructure/Notes.md`, `2. Archive/AI Intern - Summer 2026/Dominic-ActivityLog.md`.
+- By ahowerton@txamfoundation.com in the PM Dashboard.
+
 ## 2026-09-24 - Roadmap converted to the v1 format
 
 Roadmap.md converted to the standard roadmap format (`2. Agents/Roadmap Format.md`: phases, then items, with #topic tags), requested in PM Dashboard feedback #435. Converted by script; every original line kept. No phase-style headings were found, so it has no phases yet: its sections stay plain sections, and it shows on the AI Master Plan as its activity span until phases are added. Item boxes now carry status (`[/]` in progress, `[!]` blocked, `[-]` deferred) where the item already said so.
@@ -26,7 +376,7 @@ thumbnail + remove button (capped at 6); the server-side route accepts a `screen
 alongside the existing single `screenshot` field. Build-verified, committed `7ef58f5`, pushed,
 and restarted + live-verified at Dominic's daily closeout (process start postdates the build,
 health check <500). Full record of the fleet-wide rollout in the
-[Foundation AI Dashboard Notes](../Foundation%20AI%20Dashboard/Notes.md) 2026-08-27/28.
+[Foundation AI Dashboard Notes](../../3.%20Maintain/Foundation%20AI%20Dashboard/Notes.md) 2026-08-27/28.
 
 ## 2026-08-19 - Security audit H3: SSRF guard on page fetch, and the settings endpoint stops handing out provider keys
 
@@ -90,7 +440,7 @@ No code change in this repo. The change is in the dashboard registry (`foundatio
 
 **Boot metadata for this repo was already correct** (`deep-research`, port 3015, health `/DeepResearch`, `depends_on: ["llm-proxy"]`) and needed no change; it sorts to position 3 behind the proxy in the 18-app order.
 
-Related: [[../Foundation AI Dashboard/Notes|Foundation AI Dashboard Notes]] 07-29, [[../Foundation Infrastructure/Notes|Foundation Infrastructure Notes]] 07-29.
+Related: [[../../3. Maintain/Foundation AI Dashboard/Notes|Foundation AI Dashboard Notes]] 07-29, [[../../3. Maintain/Foundation Infrastructure/Notes|Foundation Infrastructure Notes]] 07-29.
 
 ## 2026-07-27 (Monday) - Near-exclusive Texas A&M scope for researcher queries (Dr. G feedback)
 
@@ -208,7 +558,7 @@ Live-validated with a ~13-min real run (George P. Mitchell): 18/33 claims suppor
 - **Pushed all 6/3 work to `origin/dev2`** (commit `f578bee`): entity anchoring + evaluator guard, URL-norm dedup, evidence dedup, source-credibility filter, SearXNG backend + DuckDuckGo default, loop-balance (circuit-breaker/FETCH-FIRST/budget), per-depth budget tuning, Foundation UI re-skin. ⚠️ **The LLM-endpoint auth fix (bearer header) was deliberately EXCLUDED from the commit per request** — `grounding.py`/`learning_store.py` not committed; auth lines stripped from `config.py`/`adaptive_worker.py`/`tools.py`'s staged copies; `api_server.py` (discover auth-probe) excluded. Verified the pushed commit has 0 auth lines. **Those auth edits remain LOCAL-ONLY in the working tree** (so the running agent still talks to the cluster) but are not in the repo. *(NB: branch is `dev2` = the active dev branch, 10 commits ahead of the stale `dev`/`main` at Apr 17.)*
 - **Restarted after the 6/3 reboot** (`:8765`, nohup — still not a systemd service; that + path-based persistence remain TODOs).
 - **Wired into the dashboard panel** at `/deep-research`: NPM location + UI converted to **relative paths + a path-prefix base-href** (so it works under `/deep-research` AND at `:8765`). UI backups: `static/index.html.dark-backup` (pre-reskin), `static/index.html.pre-basepath` (pre-relative-paths). ⚠️ **Update (later 6/4): NPM was uninstalled** (Cody — tools now go through the Entra App Proxy directly), so the `/deep-research` NPM location is **gone**. Panel access to Deep Research now depends **entirely on the Entra App Proxy publishing `/deep-research`** (Azure/Cody) — not yet done, so the tile won't work until then. The agent is still reachable directly at `:8765` on the box. The relative-path/base-href UI changes remain correct and are forward-compatible with whatever path it's eventually served under.
-- **Live runs UNBLOCKED (end of day):** the LLM proxy `10.2.35.10:4000` is back up — the cluster LiteLLM proxy was down from the reboot, but the **gemma vLLM on the Nano (`10.2.35.30:8020`) never went down**; restarted just the proxy (`AI-Distributed-Inference-Cluster/litellm/start_proxy.sh`) and verified `gemma-4-26b-a4b-nvfp4` responds through `:4000`. Deep Research can run real queries again (still `nohup`, not a service). Recovery steps: [Foundation Infrastructure/Reboot-Recovery-Runbook.md](../Foundation%20Infrastructure/Reboot-Recovery-Runbook.md).
+- **Live runs UNBLOCKED (end of day):** the LLM proxy `10.2.35.10:4000` is back up — the cluster LiteLLM proxy was down from the reboot, but the **gemma vLLM on the Nano (`10.2.35.30:8020`) never went down**; restarted just the proxy (`AI-Distributed-Inference-Cluster/litellm/start_proxy.sh`) and verified `gemma-4-26b-a4b-nvfp4` responds through `:4000`. Deep Research can run real queries again (still `nohup`, not a service). Recovery steps: [Foundation Infrastructure/Reboot-Recovery-Runbook.md](../../3.%20Maintain/Foundation%20Infrastructure/Reboot-Recovery-Runbook.md).
 
 ---
 
@@ -570,3 +920,13 @@ Deep Research Tool included in AI roundtable deck for Chris and leadership. Conc
 Original framework: Ollama + SearXNG + Streamlit. Agentic research loop: planner → search → extract → synthesize.
 
 ---
+
+## 2026-11-19 - News and updates: standing requirement
+
+Every change a staff member can see or feel gets a plain-English entry in the dashboard's **News and updates** tab (`/news`), in the same session as the work, alongside the Help Center manual update.
+
+- **When:** a new or changed screen, button, workflow, default, report number or permission; a new tool; a fix people noticed. Back-end-only changes with no visible effect need no entry.
+- **How:** `node ~/Documents/"Foundation AI Projects"/foundation-ai-dashboard/scripts/news-add.mjs --tool <toolId> --topic "..." --headline "..." --body "1 to 3 plain sentences" [--help <toolId>/<page>] [--image shot.png --caption "..."]`. It saves a draft; an admin publishes it under Admin > News. Write for the people who use the tool (what they can do now), no jargon, no commit hashes, no em dashes. Add a picture when the change is visual (blur donor and personal data, look at it first).
+- **Only live work:** record it once it is deployed, not while it is merely built.
+- **Help Center too:** if this tool has no manual in `foundation-ai-dashboard/content/wiki/<toolId>/` yet, build one in the same session and link it from the entry with `--help`.
+- The weekly job `scripts/news-draft.mjs` drafts entries from git history as a backstop; it does not replace writing the entry yourself.

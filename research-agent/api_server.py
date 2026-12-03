@@ -60,6 +60,7 @@ from job_manager import (
     sweep_stale_jobs,
 )
 from telemetry_report import report_usage
+import second_brain as _second_brain
 
 BASE_DIR           = Path(__file__).parent
 JOBS_DIR           = BASE_DIR / "jobs"
@@ -438,6 +439,9 @@ async def start_job(request: Request, body: JobCreateRequest) -> JobCreateRespon
     existing = find_running_job(query, JOBS_DIR)
     if existing:
         return JobCreateResponse(job_id=existing)
+
+    # What someone researches says what they work on: the Second Brain keeps anything durable.
+    _second_brain.observe(request.headers, f"Started a research job asking: {query}", kind="activity")
 
     # Ultra preset always runs in Thorough mode — the two are paired by design.
     thorough = body.thorough or body.depth == "ultra"

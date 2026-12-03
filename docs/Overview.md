@@ -126,3 +126,22 @@ Simplified 07-06 (`77e88d5`) to a single **Light / Medium / Heavy** toggle (the 
 **Filed Under:** Work Projects > 0. Active Priority
 **Created:** 2026-03-24
 **Last Updated:** 2026-04-27
+
+<!-- pm-dashboard:team:start -->
+## Project team (PM Dashboard)
+
+The people authorized to change this project and its notes.
+
+*Maintained by the PM Dashboard. Change it there; edits inside this section are overwritten. Last written 2026-09-29 by ahowerton@txamfoundation.com.*
+
+| Name | Role | Email |
+|---|---|---|
+| Andrew Howerton | Project lead | ahowerton@txamfoundation.com |
+| Dominic Ferrara | Developer | dferrara@txamfoundation.com |
+<!-- pm-dashboard:team:end -->
+
+## Report
+
+- **Report Category:** workflow
+- **Report Audience:** org
+- **Report Blurb:** Local multi-agent tool that turns a research question into a structured, cited report; in-house alternative to Perplexity/ChatGPT Deep Research.
