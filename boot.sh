@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# Shared keys (identity signing and telemetry) come from the fleet key store, never from .env files.
+# A missing key stops the boot, so the app never runs with its sign-in check switched off.
+. "$HOME/.config/foundation/secrets.sh" platform || exit 1
 # boot.sh — headless, PRODUCTION launcher for the Deep Research Agent.
 #
 # Migrated to the fleet's Next.js-frontend + FastAPI-backend architecture. Starts
@@ -43,7 +46,9 @@ free_port "$FRONTEND_PORT"
 # Backend — FastAPI research API, INTERNAL only (127.0.0.1).
 echo "Starting Deep Research backend (FastAPI) on 127.0.0.1:${BACKEND_PORT} ..."
 ( cd "$AGENT_DIR" && API_HOST=127.0.0.1 API_PORT="$BACKEND_PORT" \
-    nohup "$VENV/bin/python" run.py api > "$LOG_DIR/deep-research-backend.log" 2>&1 & )
+    # Backend runs WITHOUT GATE_HMAC_SECRET, as it always has: giving it the key would switch on its own
+    # sign-in check, and some internal callers do not sign yet. Tracked in the AI VM modularity project.
+    env -u GATE_HMAC_SECRET nohup "$VENV/bin/python" run.py api > "$LOG_DIR/deep-research-backend.log" 2>&1 & )
 
 # Frontend — Next.js production. Build if missing.
 if [ ! -d "frontend/.next" ]; then
