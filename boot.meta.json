@@ -1,11 +1,11 @@
 {
-  "key": "deep-research",
+  "key": "deep-research-agent",
   "name": "Deep Research Agent",
   "command": "bash boot.sh",
   "port": 3015,
   "health": "http://localhost:3015/DeepResearch",
   "depends_on": [
-    "llm-proxy"
+    "inference-cluster"
   ],
   "note": "Next.js frontend (frontend/, :3015) + FastAPI research backend (internal 127.0.0.1:8765, research-agent/run.py api). Dashboard routing plane proxies /DeepResearch -> :3015 (strip_prefix=0); the frontend rewrites /api/* + /health to the backend. Live runs stream over SSE. Migrated from the FastAPI-only static UI 2026-07-01. Do NOT use research-agent/start.sh (interactive wizard)."
 }
